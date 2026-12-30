@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pomodoro"
+version = "0.1.0"
+description = "A Pomodoro focus timer for your terminal"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+pomodoro = "pomodoro:main"
+
+[tool.setuptools]
+py-modules = ["pomodoro"]
